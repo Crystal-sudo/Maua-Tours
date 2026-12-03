@@ -1,243 +1,635 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6GTRSTKNCZ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <!-- Google Analytics: existing measurement ID retained -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6GTRSTKNCZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6GTRSTKNCZ');
+  </script>
 
-  gtag('config', 'G-6GTRSTKNCZ');
-</script> 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Maua Tours — Explore, Travel, Discover. Hiking, outdoor adventures and gear in Kenya and beyond.">
-<title>Maua Tours | Explore • Travel • Discover</title>
-<style>
-:root{
-  --green:#063d22; --green2:#0b5a31; --gold:#ffd21a; --gold2:#f5ad00;
-  --dark:#06130f; --cream:#fffdf5; --muted:#d8e5dd; --radius:28px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--cream);color:#102018;line-height:1.5}
-a{text-decoration:none;color:inherit}
-.topbar{background:#06120e;color:white;padding:10px 5%;display:flex;justify-content:space-between;gap:18px;align-items:center;font-size:.92rem}
-.topbar .contact{display:flex;gap:24px;flex-wrap:wrap}
-.topbar strong{color:var(--gold)}
-nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid #dce8df;display:flex;align-items:center;justify-content:space-between;padding:14px 5%}
-.brand{display:flex;flex-direction:column;gap:0;font-weight:900;color:var(--green);font-size:1.05rem}
-.brand-mark{width:42px;height:34px;clip-path:polygon(50% 0,100% 100%,75% 76%,50% 100%,25% 76%,0 100%);background:linear-gradient(135deg,#174d2b,#9be06b)}
-.brand small{display:block;font-size:.58rem;color:#53635a;letter-spacing:.08em}
-.menu{display:flex;gap:26px;font-weight:700;font-size:.95rem}
-.menu a:hover{color:#d49a00}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--gold);color:#111;padding:14px 24px;border-radius:999px;font-weight:900;box-shadow:0 10px 30px rgba(255,190,0,.22);transition:.25s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 15px 35px rgba(255,190,0,.34)}
-.hero{min-height:650px;display:grid;place-items:center;position:relative;overflow:hidden;background:
-linear-gradient(90deg,rgba(2,25,15,.76),rgba(2,25,15,.15) 55%,rgba(2,25,15,.52)),
-url("maua-tours-hero.png") center/cover no-repeat;}
-.hero-inner{width:min(1200px,90%);padding:110px 0;display:flex;align-items:center;min-height:650px}
-.kicker{display:inline-block;color:#122015;background:var(--gold);font-weight:900;padding:8px 14px;border-radius:999px;margin-bottom:20px}
-h1{font-size:clamp(3.2rem,8vw,7rem);line-height:.86;color:white;text-transform:uppercase;letter-spacing:-.06em;text-shadow:0 8px 30px rgba(0,0,0,.45)}
-h1 span{color:var(--gold)}
-.tagline{font-size:clamp(1.25rem,2vw,2rem);font-weight:800;color:white;margin:22px 0 12px}
-.hero p{max-width:620px;color:#e9f2ed;font-size:1.08rem}
-.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-.btn.secondary{background:transparent;color:white;border:1px solid rgba(255,255,255,.55);box-shadow:none}
-.hero-copy{max-width:600px;margin-left:auto;margin-right:3%}
-.strip{background:linear-gradient(135deg,#053b21,#0b5b31);color:white;display:grid;grid-template-columns:repeat(5,1fr);padding:25px 5%;border-bottom:3px solid var(--gold)}
-.feature{text-align:center;padding:10px 14px;border-right:1px solid rgba(255,255,255,.18)}
-.feature:last-child{border:0}.feature b{display:block;color:var(--gold);font-size:1.1rem}.feature span{font-size:.88rem;color:#dbe8df}
-section{padding:90px 5%}.section-head{text-align:center;max-width:760px;margin:0 auto 42px}
-.eyebrow{color:#9a6b00;font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
-h2{font-size:clamp(2.2rem,5vw,4.2rem);line-height:1;margin:10px 0;color:var(--green);letter-spacing:-.04em}
-.section-head p{color:#627067}
-.services{background:#f3f8f2}.cards{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{background:white;border:1px solid #e1ebe4;border-radius:24px;padding:28px;min-height:220px;box-shadow:0 12px 40px rgba(17,61,37,.07);transition:.25s}
-.card:hover{transform:translateY(-6px);box-shadow:0 20px 55px rgba(17,61,37,.13)}
-.icon{width:48px;height:48px;border-radius:16px;background:#eaf6e9;color:var(--green);display:grid;place-items:center;font-size:1.4rem;margin-bottom:18px}
-.card h3{font-size:1.25rem;color:var(--green);margin-bottom:8px}.card p{color:#647169}
-.destinations{background:white}.dest-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
-.dest{min-height:300px;border-radius:24px;overflow:hidden;position:relative;background:#173c29;box-shadow:0 14px 40px rgba(0,0,0,.1)}
-.dest::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(0,0,0,.82))}
-.dest .fake-photo{height:100%;min-height:300px;background:linear-gradient(140deg,#89b5d6 0%,#2b5b3c 50%,#e2b85d 100%);filter:saturate(1.1)}
-.dest:nth-child(2) .fake-photo{background:linear-gradient(145deg,#d7c28e,#b78b4e 45%,#365d2b)}
-.dest:nth-child(3) .fake-photo{background:linear-gradient(145deg,#76a9c4,#2f7d61 45%,#f2d8c0)}
-.dest:nth-child(4) .fake-photo{background:linear-gradient(145deg,#6e9c61,#1c5c39,#b8dfb1)}
-.dest:nth-child(5) .fake-photo{background:linear-gradient(145deg,#3b91c4,#4fc4dc 45%,#e7d49b)}
-.dest-info{position:absolute;z-index:2;bottom:20px;left:20px;color:white}.dest-info b{font-size:1.25rem}.dest-info small{display:block;color:var(--gold);font-weight:800;margin-bottom:5px}
-.cta{padding:70px 5%;background:linear-gradient(115deg,#042d1a,#0a6335 60%,#123e28);color:white;position:relative;overflow:hidden}
-.cta:before{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(255,210,26,.25);border-radius:50%;right:-180px;top:-260px}
-.cta-inner{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:30px;position:relative}.cta h2{color:white}.cta p{color:#d9e8df;max-width:650px}
-.contact{background:#07120e;color:white}.contact-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.contact h2{color:white}.contact-item{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.13)}.contact-item span{color:#aebfb5;display:block;font-size:.82rem;text-transform:uppercase;letter-spacing:.12em}.contact-item b{font-size:1.05rem}
-form{background:#0d251a;padding:28px;border-radius:26px;border:1px solid rgba(255,255,255,.1)}input,textarea{width:100%;background:#07120e;border:1px solid #284333;color:white;padding:14px 16px;border-radius:13px;margin-bottom:13px;font:inherit}textarea{min-height:120px;resize:vertical}
-footer{background:#030a07;color:#92a69b;padding:25px 5%;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:.85rem}
-@media(max-width:900px){.menu{display:none}.hero-inner{grid-template-columns:1fr}.hero-copy{max-width:600px;margin-left:auto;margin-right:3%}.hero-card{max-width:620px}.strip{grid-template-columns:repeat(2,1fr)}.feature{border-bottom:1px solid rgba(255,255,255,.12)}.cards{grid-template-columns:repeat(2,1fr)}.dest-grid{grid-template-columns:repeat(2,1fr)}.cta-inner{flex-direction:column;align-items:flex-start}.contact-grid{grid-template-columns:1fr}}
-@media(max-width:560px){.topbar{font-size:.78rem}.topbar .contact{gap:10px}.hero{min-height:auto}.hero-inner{padding:65px 0}.hero-copy{max-width:600px;margin-left:auto;margin-right:3%}h1{font-size:3.8rem}.strip{grid-template-columns:1fr}.cards,.dest-grid{grid-template-columns:1fr}section{padding:65px 5%}.dest,.dest .fake-photo{min-height:240px}}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover hiking, outdoor adventures, tours and outdoor gear with Maua Tours in Kenya. Plan your next journey with us.">
+  <meta name="theme-color" content="#063d22">
+  <meta property="og:title" content="Maua Tours | Explore • Travel • Discover">
+  <meta property="og:description" content="Hiking, outdoor adventures and gear in Kenya and beyond.">
+  <meta property="og:type" content="website">
+  <title>Maua Tours | Explore • Travel • Discover</title>
 
-/* Floating WhatsApp button */
-.whatsapp-float{
-  position:fixed;
-  right:24px;
-  bottom:24px;
-  z-index:9999;
-  display:flex;
-  align-items:center;
-  gap:10px;
-  background:#25D366;
-  color:#fff;
-  padding:14px 18px;
-  border-radius:999px;
-  font-weight:900;
-  font-size:.9rem;
-  box-shadow:0 10px 30px rgba(0,0,0,.25);
-  transition:.25s;
-}
-.whatsapp-float:hover{
-  transform:translateY(-3px) scale(1.02);
-  box-shadow:0 15px 35px rgba(0,0,0,.3);
-}
-.whatsapp-float svg{
-  width:25px;
-  height:25px;
-  fill:currentColor;
-  flex:none;
-}
-@media(max-width:560px){
-  .whatsapp-float{
-    right:16px;
-    bottom:16px;
-    width:56px;
-    height:56px;
-    padding:0;
-    justify-content:center;
-  }
-  .whatsapp-float span{display:none}
-}
+  <style>
+    :root {
+      --green: #063d22;
+      --green-2: #0b5a31;
+      --green-dark: #06130f;
+      --gold: #ffd21a;
+      --cream: #fffdf5;
+      --ink: #14231a;
+      --muted: #647169;
+      --line: #e1e9e2;
+      --radius: 22px;
+      --shadow: 0 14px 38px rgba(17, 61, 37, .09);
+    }
 
-</style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      margin: 0;
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.6;
+    }
+    body.menu-open { overflow: hidden; }
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea { font: inherit; }
+    img { max-width: 100%; display: block; }
+    .container { width: min(1160px, calc(100% - 40px)); margin-inline: auto; }
+
+    .topbar {
+      padding: 8px 0;
+      background: #06120e;
+      color: #edf5ef;
+      font-size: .86rem;
+    }
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px 24px;
+      flex-wrap: wrap;
+    }
+    .topbar a { color: var(--gold); font-weight: 700; }
+    .topbar-tagline { color: #c8d8cd; }
+
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,.96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+    }
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      color: var(--green);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: .045em;
+      flex-shrink: 0;
+    }
+    .brand small {
+      margin-top: 5px;
+      color: #68776d;
+      font-size: .61rem;
+      letter-spacing: .12em;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(16px, 2.5vw, 30px);
+      font-size: .92rem;
+      font-weight: 700;
+    }
+    .nav-links a:not(.btn):hover,
+    .nav-links a:not(.btn):focus-visible { color: #a97800; }
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 21px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #172014;
+      font-weight: 900;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(255,190,0,.2);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(255,190,0,.3); }
+    .menu-toggle {
+      display: none;
+      width: 46px;
+      height: 46px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: white;
+      color: var(--green);
+      cursor: pointer;
+      font-size: 1.45rem;
+      line-height: 1;
+    }
+
+    .hero {
+      min-height: 590px;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(2,25,15,.84), rgba(2,25,15,.35) 65%, rgba(2,25,15,.2)),
+        url("maua-tours-hero.png") center/cover no-repeat,
+        #173c29;
+      color: white;
+    }
+    .hero-content { padding-block: 96px; max-width: 690px; }
+    .eyebrow-pill {
+      display: inline-block;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #182216;
+      font-size: .78rem;
+      font-weight: 900;
+      letter-spacing: .08em;
+    }
+    h1 {
+      margin: 22px 0 16px;
+      font-size: clamp(2.8rem, 7.5vw, 6rem);
+      line-height: .98;
+      letter-spacing: -.055em;
+      text-transform: uppercase;
+    }
+    h1 span { color: var(--gold); }
+    .hero-lead { max-width: 560px; color: #edf5ef; font-size: clamp(1.05rem, 2vw, 1.25rem); }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn-outline {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 48px;
+      padding: 11px 20px;
+      border: 1px solid rgba(255,255,255,.7);
+      border-radius: 999px;
+      color: white;
+      font-weight: 800;
+    }
+    .btn-outline:hover { background: rgba(255,255,255,.12); }
+
+    .highlights {
+      background: linear-gradient(120deg, #053b21, #0b5b31);
+      border-bottom: 3px solid var(--gold);
+      color: white;
+    }
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding-block: 20px;
+    }
+    .highlight {
+      padding: 12px 18px;
+      text-align: center;
+      border-right: 1px solid rgba(255,255,255,.18);
+    }
+    .highlight:last-child { border-right: 0; }
+    .highlight strong { display: block; color: var(--gold); font-size: 1rem; }
+    .highlight span { color: #dbe8df; font-size: .85rem; }
+
+    section { padding: 78px 0; }
+    .section-heading { max-width: 720px; margin: 0 auto 38px; text-align: center; }
+    .eyebrow {
+      color: #946900;
+      font-size: .76rem;
+      font-weight: 900;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin: 9px 0 13px;
+      color: var(--green);
+      font-size: clamp(2rem, 4.5vw, 3.55rem);
+      line-height: 1.08;
+      letter-spacing: -.04em;
+    }
+    .section-heading p { margin: 0; color: var(--muted); }
+    .about-copy {
+      max-width: 790px;
+      margin: auto;
+      color: #526157;
+      text-align: center;
+      font-size: 1.06rem;
+    }
+
+    .services { background: #f2f7f1; }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .service-card {
+      min-height: 215px;
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .service-icon {
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      margin-bottom: 17px;
+      border-radius: 14px;
+      background: #eaf5e9;
+      font-size: 1.35rem;
+    }
+    .service-card h3 { margin: 0 0 8px; color: var(--green); font-size: 1.15rem; }
+    .service-card p { margin: 0; color: var(--muted); font-size: .94rem; }
+
+    .destinations { background: white; }
+    .destination-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .destination {
+      position: relative;
+      min-height: 285px;
+      overflow: hidden;
+      display: flex;
+      align-items: end;
+      border-radius: 19px;
+      isolation: isolate;
+      background: linear-gradient(145deg, #89b5d6, #2b5b3c 55%, #e2b85d);
+    }
+    .destination:nth-child(2) { background: linear-gradient(145deg, #d7c28e, #b78b4e 48%, #365d2b); }
+    .destination:nth-child(3) { background: linear-gradient(145deg, #76a9c4, #2f7d61 55%, #f2d8c0); }
+    .destination:nth-child(4) { background: linear-gradient(145deg, #6e9c61, #1c5c39 58%, #b8dfb1); }
+    .destination:nth-child(5) { background: linear-gradient(145deg, #3b91c4, #4fc4dc 50%, #e7d49b); }
+    .destination::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(transparent 25%, rgba(0,0,0,.78));
+    }
+    .destination-copy { padding: 18px; color: white; }
+    .destination-copy small {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--gold);
+      font-size: .72rem;
+      font-weight: 900;
+      letter-spacing: .1em;
+    }
+    .destination-copy strong { font-size: 1.13rem; }
+
+    .cta {
+      padding: 58px 0;
+      background: linear-gradient(115deg, #042d1a, #0a6335 65%, #123e28);
+      color: white;
+    }
+    .cta-inner { display: flex; justify-content: space-between; align-items: center; gap: 28px; }
+    .cta h2 { color: white; }
+    .cta p { max-width: 620px; margin-bottom: 0; color: #d9e8df; }
+
+    .contact-section { background: #07120e; color: white; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(28px, 5vw, 60px);
+      align-items: start;
+    }
+    .contact-section h2 { color: white; }
+    .contact-intro { max-width: 480px; color: #b8c8bf; }
+    .contact-detail { padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.13); }
+    .contact-detail span {
+      display: block;
+      color: #aebfb5;
+      font-size: .75rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .contact-detail a, .contact-detail strong { font-size: 1.02rem; overflow-wrap: anywhere; }
+    .contact-form {
+      padding: 25px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius);
+      background: #0d251a;
+    }
+    .contact-form label {
+      display: block;
+      margin: 0 0 6px;
+      color: #e5eee8;
+      font-size: .86rem;
+      font-weight: 700;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      min-height: 48px;
+      margin: 0 0 15px;
+      padding: 12px 14px;
+      border: 1px solid #355341;
+      border-radius: 11px;
+      outline: none;
+      background: #07120e;
+      color: white;
+    }
+    .contact-form input:focus, .contact-form textarea:focus { border-color: var(--gold); }
+    .contact-form textarea { min-height: 115px; resize: vertical; }
+    .form-note { margin: 12px 0 0; color: #b8c8bf; font-size: .8rem; }
+    .contact-form .btn { width: 100%; }
+
+    footer { padding: 22px 0; background: #030a07; color: #a8b8ae; font-size: .85rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 90;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      min-height: 54px;
+      padding: 12px 17px;
+      border-radius: 999px;
+      background: #25d366;
+      color: white;
+      font-size: .88rem;
+      font-weight: 900;
+      box-shadow: 0 9px 28px rgba(0,0,0,.24);
+    }
+    .whatsapp-float svg { width: 23px; height: 23px; fill: currentColor; flex: none; }
+
+    a:focus-visible, button:focus-visible { outline: 3px solid #d49a00; outline-offset: 3px; }
+
+    @media (max-width: 900px) {
+      .menu-toggle { display: inline-grid; place-items: center; margin-left: auto; }
+      .nav-links {
+        position: fixed;
+        inset: 76px 0 auto 0;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 20px 22px;
+        border-bottom: 1px solid var(--line);
+        background: white;
+        box-shadow: 0 16px 24px rgba(0,0,0,.08);
+      }
+      .nav-links.is-open { display: flex; flex-direction: column; }
+      .nav-links a:not(.btn) { padding: 13px 4px; border-bottom: 1px solid #edf1ed; }
+      .nav-links .btn { margin-top: 14px; }
+      .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .destination-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .destination { min-height: 245px; }
+    }
+
+    @media (max-width: 600px) {
+      .container { width: min(100% - 30px, 1160px); }
+      .topbar { font-size: .76rem; }
+      .topbar-inner { justify-content: center; text-align: center; }
+      .topbar-tagline { display: none; }
+      .nav-inner { min-height: 68px; }
+      .nav-links { inset-block-start: 68px; }
+      .brand { font-size: .96rem; }
+      .brand small { font-size: .55rem; }
+      .hero { min-height: 520px; background-position: 58% center; }
+      .hero-content { padding-block: 70px; }
+      h1 { font-size: clamp(2.65rem, 13vw, 4.2rem); }
+      .hero-actions { align-items: stretch; flex-direction: column; max-width: 310px; }
+      .hero-actions .btn, .hero-actions .btn-outline { width: 100%; }
+      .highlight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block: 10px; }
+      .highlight { padding: 12px 8px; }
+      .highlight:nth-child(2) { border-right: 0; }
+      .highlight:nth-child(3), .highlight:nth-child(4) { border-top: 1px solid rgba(255,255,255,.16); }
+      section { padding: 58px 0; }
+      .section-heading { margin-bottom: 28px; }
+      .card-grid { grid-template-columns: 1fr; gap: 13px; }
+      .service-card { min-height: auto; padding: 21px; }
+      .destination-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+      .destination { min-height: 205px; border-radius: 15px; }
+      .destination-copy { padding: 13px; }
+      .destination-copy strong { font-size: 1rem; }
+      .cta { padding: 48px 0; }
+      .cta-inner { align-items: flex-start; flex-direction: column; gap: 20px; }
+      .contact-grid { grid-template-columns: 1fr; gap: 28px; }
+      .contact-form { padding: 19px; }
+      .whatsapp-float { right: 14px; bottom: 14px; width: 54px; height: 54px; padding: 0; justify-content: center; }
+      .whatsapp-float span { display: none; }
+      .footer-inner { flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
 </head>
+
 <body>
-
-<a class="whatsapp-float"
-   href="https://wa.me/254722381811?text=Hello%20Maua%20Tours%2C%20I%27d%20like%20to%20plan%20an%20adventure."
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Chat with Maua Tours on WhatsApp">
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.52 0 .19 5.33.19 11.88c0 2.09.55 4.13 1.59 5.92L.1 24l6.35-1.66a11.83 11.83 0 0 0 5.62 1.43h.01c6.54 0 11.87-5.33 11.87-11.88 0-3.17-1.23-6.14-3.43-8.41ZM12.08 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.77.99 1.01-3.67-.23-.38a9.9 9.9 0 1 1 8.4 4.65Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.46-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.72.23 1.38.2 1.9.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
-  </svg>
-  <span>Chat with us on WhatsApp</span>
-</a>
-
-
-<header class="topbar">
-  <div class="contact"><span>☎ <strong>+254 722 381 811</strong></span><span>✉ mauatours@gmail.com</span></div>
-  <div>Explore • Travel • Discover</div>
-</header>
-
-<nav>
-  <a class="brand" href="#home"><span style="font-weight:900;letter-spacing:.04em">MAUA TOURS</span><small>EXPLORE • TRAVEL • DISCOVER</small></a>
-  <div class="menu">
-    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
-    <a href="#destinations">Destinations</a><a href="#contact">Contact</a>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>Call us: <a href="tel:+254722381811">+254 722 381 811</a> <span aria-hidden="true">·</span> <a href="mailto:mauatours@gmail.com">mauatours@gmail.com</a></div>
+      <div class="topbar-tagline">Explore • Travel • Discover</div>
+    </div>
   </div>
-  <a class="btn" href="#contact">Book Now →</a>
-</nav>
 
-<main>
-<section class="hero hero-clean" id="home">
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <span class="kicker">KENYA • OUTDOORS • ADVENTURE</span>
-      <div class="tagline">Your next adventure starts here.</div>
-      <p>Hiking, outdoor gear and unforgettable experiences across Kenya and beyond.</p>
-      <div class="actions">
-        <a class="btn" href="#contact">Book Your Adventure →</a>
-        <a class="btn secondary" href="#destinations">Explore Destinations</a>
+  <header class="site-nav">
+    <nav class="container nav-inner" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Maua Tours home">
+        <span>MAUA TOURS</span>
+        <small>EXPLORE • TRAVEL • DISCOVER</small>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Experiences</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#contact" class="btn">Plan a Trip</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow-pill">KENYA · OUTDOORS · ADVENTURE</span>
+          <h1>Find your <span>next</span> adventure.</h1>
+          <p class="hero-lead">Discover guided hikes, outdoor experiences and the gear to make every journey count.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Plan Your Adventure <span aria-hidden="true">→</span></a>
+            <a class="btn-outline" href="#destinations">Explore Destinations</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="highlights" aria-label="Maua Tours services at a glance">
+      <div class="container highlight-grid">
+        <div class="highlight"><strong>Guided Hikes</strong><span>Trails and expeditions</span></div>
+        <div class="highlight"><strong>Outdoor Gear</strong><span>Practical trail essentials</span></div>
+        <div class="highlight"><strong>Group Adventures</strong><span>Private and corporate</span></div>
+        <div class="highlight"><strong>Travel Support</strong><span>Help planning your trip</span></div>
       </div>
     </div>
-</div>
-</section>
 
-<div class="strip">
-  <div class="feature"><b>⛰ Guided Hikes</b><span>Expeditions & trails</span></div>
-  <div class="feature"><b>🎒 Premium Gear</b><span>Outdoor equipment</span></div>
-  <div class="feature"><b>✓ Safe Travel</b><span>Reliable adventures</span></div>
-  <div class="feature"><b>👥 Group Tours</b><span>Corporate & private</span></div>
-  <div class="feature"><b>◉ Support</b><span>Adventure assistance</span></div>
-</div>
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">About Maua Tours</div>
+          <h2>Make room for the outdoors.</h2>
+        </div>
+        <p class="about-copy">Maua Tours brings together outdoor experiences and adventure essentials, helping individuals and groups explore Kenya with confidence. Whether you are preparing for a hike or planning a group getaway, start with a conversation and shape a journey that suits you.</p>
+      </div>
+    </section>
 
-<section id="about">
-  <div class="section-head">
-    <div class="eyebrow">The Maua experience</div>
-    <h2>Adventure in every step.</h2>
-    <p>Built around the spirit of exploration, Maua Tours connects travelers with memorable outdoor experiences and practical adventure gear.</p>
-  </div>
-</section>
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Our experiences</div>
+          <h2>Choose how you explore.</h2>
+          <p>From the first trail to a group getaway, let's plan around what matters to you.</p>
+        </div>
+        <div class="card-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🥾</div>
+            <h3>Guided Hikes</h3>
+            <p>Explore scenic trails with planned outdoor experiences and guide support.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🎒</div>
+            <h3>Outdoor Gear</h3>
+            <p>Find footwear, apparel, backpacks and practical equipment for the outdoors.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🧭</div>
+            <h3>Adventure Tours</h3>
+            <p>Plan escapes across Kenya's mountains, forests, wildlife areas and coast.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">👥</div>
+            <h3>Group & Corporate</h3>
+            <p>Arrange outdoor activities for teams, organizations, friends and families.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section class="services" id="services">
-  <div class="section-head">
-    <div class="eyebrow">What we do</div>
-    <h2>Ready for your next adventure?</h2>
-    <p>Choose an experience, equip yourself properly, and let the journey begin.</p>
-  </div>
-  <div class="cards">
-    <article class="card"><div class="icon">🥾</div><h3>Guided Hikes</h3><p>Explore scenic trails with experienced guides and carefully planned outdoor experiences.</p></article>
-    <article class="card"><div class="icon">🎒</div><h3>Outdoor Gear</h3><p>Discover footwear, apparel, backpacks, camping equipment and practical trail essentials.</p></article>
-    <article class="card"><div class="icon">🧭</div><h3>Adventure Tours</h3><p>Plan memorable escapes across Kenya's mountains, wildlife landscapes, forests and coast.</p></article>
-    <article class="card"><div class="icon">👥</div><h3>Group & Corporate</h3><p>Outdoor experiences designed for teams, groups, friends and organizations.</p></article>
-  </div>
-</section>
+    <section class="destinations" id="destinations">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Explore Kenya</div>
+          <h2>Where will you go?</h2>
+          <p>A few ideas to get your next journey started.</p>
+        </div>
+        <div class="destination-grid">
+          <article class="destination"><div class="destination-copy"><small>MOUNTAIN</small><strong>Mount Kenya</strong></div></article>
+          <article class="destination"><div class="destination-copy"><small>SAFARI</small><strong>Maasai Mara</strong></div></article>
+          <article class="destination"><div class="destination-copy"><small>WILDLIFE</small><strong>Lake Nakuru</strong></div></article>
+          <article class="destination"><div class="destination-copy"><small>FOREST</small><strong>Aberdare Ranges</strong></div></article>
+          <article class="destination"><div class="destination-copy"><small>COAST</small><strong>Diani Beach</strong></div></article>
+        </div>
+      </div>
+    </section>
 
-<section class="destinations" id="destinations">
-  <div class="section-head">
-    <div class="eyebrow">Discover Kenya</div>
-    <h2>Popular destinations</h2>
-    <p>From mountain trails to wildlife and the coast, your next story starts here.</p>
-  </div>
-  <div class="dest-grid">
-    <article class="dest"><div class="fake-photo"></div><div class="dest-info"><small>⛰ MOUNTAIN</small><b>Mount Kenya</b></div></article>
-    <article class="dest"><div class="fake-photo"></div><div class="dest-info"><small>🦁 SAFARI</small><b>Maasai Mara</b></div></article>
-    <article class="dest"><div class="fake-photo"></div><div class="dest-info"><small>🦩 WILDLIFE</small><b>Lake Nakuru</b></div></article>
-    <article class="dest"><div class="fake-photo"></div><div class="dest-info"><small>🌲 FOREST</small><b>Aberdare Ranges</b></div></article>
-    <article class="dest"><div class="fake-photo"></div><div class="dest-info"><small>🌴 COAST</small><b>Diani Beach</b></div></article>
-  </div>
-</section>
+    <section class="cta">
+      <div class="container cta-inner">
+        <div>
+          <div class="eyebrow" style="color:var(--gold)">Start planning</div>
+          <h2>Let's make it a journey to remember.</h2>
+          <p>Share your destination, preferred dates and the kind of experience you have in mind.</p>
+        </div>
+        <a class="btn" href="#contact">Make an Enquiry <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
 
-<section class="cta">
-  <div class="cta-inner">
-    <div><div class="eyebrow" style="color:var(--gold)">Your next story starts here</div><h2>Plan your adventure today.</h2><p>Tell us where you want to go, what you want to experience, and when you want to start.</p></div>
-    <a class="btn" href="#contact">Start Planning →</a>
-  </div>
-</section>
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="eyebrow" style="color:var(--gold)">Get in touch</div>
+          <h2>Tell us what you're planning.</h2>
+          <p class="contact-intro">Have a hike, tour or group experience in mind? Contact Maua Tours and let's discuss the details.</p>
+          <div class="contact-detail"><span>Phone / WhatsApp</span><a href="tel:+254722381811">+254 722 381 811</a></div>
+          <div class="contact-detail"><span>Email</span><a href="mailto:mauatours@gmail.com">mauatours@gmail.com</a></div>
+          <div class="contact-detail"><span>Based in</span><strong>Nairobi, Kenya</strong></div>
+        </div>
 
-<section class="contact" id="contact">
-  <div class="contact-grid">
-    <div>
-      <div class="eyebrow" style="color:var(--gold)">Let's talk</div>
-      <h2>Contact Maua Tours</h2>
-      <p style="color:#b8c8bf;margin:15px 0 25px">Ready to hike, travel or explore? Reach out and let's plan your next adventure.</p>
-      <div class="contact-item"><span>Phone / WhatsApp</span><b>+254 722 381 811</b></div>
-      <div class="contact-item"><span>Email</span><b>mauatours@gmail.com</b></div>
-      <div class="contact-item"><span>Location</span><b>Nairobi, Kenya</b></div>
+        <form class="contact-form" id="enquiry-form">
+          <label for="visitor-name">Your name</label>
+          <input id="visitor-name" name="name" autocomplete="name" placeholder="Enter your name" required>
+
+          <label for="visitor-phone">Phone / WhatsApp</label>
+          <input id="visitor-phone" name="phone" type="tel" autocomplete="tel" placeholder="Your contact number">
+
+          <label for="visitor-email">Email address</label>
+          <input id="visitor-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+
+          <label for="visitor-message">What would you like to plan?</label>
+          <textarea id="visitor-message" name="message" placeholder="Destination, dates, group size or the gear you need..." required></textarea>
+
+          <button class="btn" type="submit">Send Enquiry on WhatsApp <span aria-hidden="true">→</span></button>
+          <p class="form-note">Your message will open in WhatsApp for you to review and send. No details are submitted to this website.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Maua Tours. All rights reserved.</span>
+      <span>Explore • Travel • Discover</span>
     </div>
-    <form onsubmit="event.preventDefault(); alert('Thank you! Please contact Maua Tours directly at +254 722 381 811 to confirm your booking.');">
-      <input required placeholder="Your name">
-      <input required type="email" placeholder="Email address">
-      <input placeholder="Phone / WhatsApp">
-      <textarea required placeholder="Tell us about your adventure..."></textarea>
-      <button class="btn" type="submit" style="border:0;cursor:pointer;width:100%">Send Enquiry →</button>
-    </form>
-  </div>
-</section>
-</main>
+  </footer>
 
-<footer>
-  <div>© 2026 Maua Tours. All Rights Reserved.</div>
-  <div>Explore • Travel • Discover</div>
-</footer>
+  <a class="whatsapp-float"
+     href="https://wa.me/254722381811?text=Hello%20Maua%20Tours%2C%20I%27d%20like%20to%20plan%20an%20adventure."
+     target="_blank" rel="noopener noreferrer" aria-label="Chat with Maua Tours on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.52 0 .19 5.33.19 11.88c0 2.09.55 4.13 1.59 5.92L.1 24l6.35-1.66a11.83 11.83 0 0 0 5.62 1.43h.01c6.54 0 11.87-5.33 11.87-11.88 0-3.17-1.23-6.14-3.43-8.41ZM12.08 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.77.99 1.01-3.67-.23-.38a9.9 9.9 0 1 1 8.4 4.65Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.2-.65.07-.3-.15-1.26-.46-2.4-1.46-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.72.23 1.38.2 1.9.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+    <span>Chat on WhatsApp</span>
+  </a>
+
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    function closeMenu() {
+      navLinks.classList.remove('is-open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open navigation menu');
+      menuButton.textContent = '☰';
+      document.body.classList.remove('menu-open');
+    }
+
+    menuButton.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('is-open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+      menuButton.textContent = isOpen ? '×' : '☰';
+      document.body.classList.toggle('menu-open', isOpen);
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 900) closeMenu();
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('enquiry-form').addEventListener('submit', event => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const name = form.elements.name.value.trim();
+      const phone = form.elements.phone.value.trim() || 'Not provided';
+      const email = form.elements.email.value.trim() || 'Not provided';
+      const message = form.elements.message.value.trim();
+      const text = `Hello Maua Tours, I would like to make an enquiry.%0A%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AEmail: ${encodeURIComponent(email)}%0AEnquiry: ${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/254722381811?text=${text}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
 </body>
 </html>
