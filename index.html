@@ -143,8 +143,12 @@ html{-webkit-tap-highlight-color:rgba(255,194,14,.3)}
   .gear .card:active{transform:scale(.985)}
 }
 
+
+.gear .meta .price{grid-column:1;display:inline-flex;align-self:start;width:max-content;max-width:100%;padding:.32rem .62rem;border-radius:999px;background:#fff5cc;color:#172b1f;font-size:.78rem;font-weight:900;line-height:1.35}
+.gear .meta .go{grid-row:1/4}
+@media(max-width:520px){.gear .meta .price{font-size:.74rem}}
 </style>
-<meta name="description" content="Explore hiking, camping and outdoor sportswear at Maua Hiking N Sportswear. Discover trail gear and contact us on WhatsApp.">
+<meta name="description" content="Explore hiking, camping, outdoor sportswear and binoculars at Maua Hiking N Sportswear. Discover trail gear and contact us on WhatsApp.">
 <meta name="theme-color" content="#0E3B2A"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Maua Hiking N Sportswear | Camping, hiking and adventure gear</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -211,31 +215,34 @@ html{-webkit-tap-highlight-color:rgba(255,194,14,.3)}
 /* ADD NEW ITEMS HERE: copy a line, change the name/category/text/image, add the photo to products/.
    tag is optional ("New", "Best seller"…). big:1 makes a card double-size (use for one hero item). */
 const GEAR=[
-{n:'Storm Shell Waterproof Jacket',c:'Clothing',d:'Hooded rain shell with zip pockets and adjustable cuffs.',img:'jacket.webp',t:'#F8DDB0',tag:'Waterproof',big:1},
-{n:'Quick-Dry Hiking Shirt',c:'Clothing',d:'Light long-sleeve with a zip chest pocket for keys and cash.',img:'shirt.webp',t:'#F6D3BC'},
-{n:'Hiking Trousers',c:'Clothing',d:'Stretch two-tone trousers with tough knee panels.',img:'pants-trek.webp',t:'#DADFD6'},
-{n:'Rain Trousers',c:'Clothing',d:'Light navy over-trousers with elastic waist for wet days.',img:'pants.webp',t:'#CBDAE8'},
-{n:'Fleece Jacket',c:'Clothing',d:'Soft warm mid-layer for cold mornings and campfire nights.',img:'fleece-red.webp',t:'#F6CFD2',tag:'Warm'},
-{n:'Glacier Softshell Jacket',c:'Clothing',d:'Fleece-lined hooded softshell with zip pockets.',img:'softshell-blue.webp',t:'#BFE0EE'},
-{n:'Shadow Softshell Jacket',c:'Clothing',d:'Black fleece-lined softshell with a warm hood.',img:'softshell-black.webp',t:'#D9DDD6'},
-{n:'Quick-Dry Hiking Shirt · Sand',c:'Clothing',d:'Desert khaki version with the same zip chest pocket.',img:'shirt-khaki.webp',t:'#EBDCC3'},
-{n:'Hiking Socks · Black',c:'Accessories',d:'Two pairs. Cushioned, with padded heel and toe.',img:'socks-black.webp',t:'#EBD9BD'},
-{n:'Hiking Socks · Navy',c:'Accessories',d:'Two pairs in navy with an arch support band.',img:'socks-navy.webp',t:'#C9D8E6'},
-{n:'Hiking Hat · Olive',c:'Accessories',d:'Full-brim sun hat with vent eyelets and chin cord.',img:'hat.webp',t:'#E4E8C4'},
-{n:'Hiking Hat · Tan',c:'Accessories',d:'The same wide brim in tan.',img:'hat-tan.webp',t:'#F0DCB8'},
-{n:'Sunglasses',c:'Accessories',d:'Matte-black frames with dark lenses for glare on the trail.',img:'sunglasses.webp',t:'#E4E6EC',tag:'New'},
-{n:'Tactical Fingerless Gloves',c:'Accessories',d:'Padded knuckles, grippy palms and an adjustable wrist strap.',img:'gloves-tactical.webp',t:'#E3E8C0',tag:'New'},
-{n:'Thermal Running Gloves',c:'Accessories',d:'Thin stretchy gloves for cold starts and layering.',img:'gloves-thermal.webp',t:'#D9DEE6'},
-{n:'Camping Tent',c:'Camping',d:'Quick-pitch dome tent with a roomy door and mesh window.',img:'tent.webp',t:'#C8D8C2',scene:1,tag:'Camp'},
-{n:'Sleeping Bag',c:'Camping',d:'Warm hooded mummy bag with compression sack and pillow.',img:'sleeping-bag.webp',t:'#EADCC4'},
-{n:'Inflatable Sleeping Mat · Navy',c:'Camping',d:'Air-cell mat with a built-in pillow. Light to carry.',img:'mat-navy.webp',t:'#CBD6EA',tag:'New'},
-{n:'Self-Inflating Mat · Green',c:'Camping',d:'Thick, comfy mat that rolls up small for the pack.',img:'mat-green.webp',t:'#D6E5C6',tag:'New'},
-{n:'Camp Cot',c:'Camping',d:'Padded folding cot for a proper night under the stars.',img:'camp-cot.webp',t:'#E2DCCD',scene:1},
-{n:'Expedition Hiking Backpack',c:'Packs',d:'Big-capacity frame pack with side pockets and straps.',img:'pack-green.webp',t:'#DDEBC0',tag:'New'},
-{n:'Trail Pack 30L',c:'Packs',d:'Day-hike pack with chest strap, mesh pockets and rain-ready zips.',img:'pack-red.webp',t:'#F3D2CE',tag:'New'},
-{n:'Camo Rucksack',c:'Packs',d:'Tough camouflage pack with webbing and roomy compartments.',img:'pack-camo.webp',t:'#D5DDC4',tag:'New'},
-{n:'Heritage Canvas Rucksack',c:'Packs',d:'Rugged canvas-and-leather pack with roomy side pockets.',img:'rucksack.webp',t:'#D8E1C6',tag:'Statement piece'},
-{n:'Trail Shoes',c:'Footwear',d:'Low-cut grippy trail shoe with a deep-lug outsole.',img:'trail-shoe.webp',t:'#DDE3DB',tag:'New'}
+{n:'Storm Shell Waterproof Jacket',c:'Clothing',d:'Hooded rain shell with zip pockets and adjustable cuffs.',img:'jacket.webp',t:'#F8DDB0',tag:'Waterproof',big:1,price:'Market guide: KSh 4,600–7,850'},
+{n:'Quick-Dry Hiking Shirt',c:'Clothing',d:'Light long-sleeve with a zip chest pocket for keys and cash.',img:'shirt.webp',t:'#F6D3BC',price:'Market guide: KSh 1,850–3,500'},
+{n:'Hiking Trousers',c:'Clothing',d:'Stretch two-tone trousers with tough knee panels.',img:'pants-trek.webp',t:'#DADFD6',price:'Market guide: KSh 3,950–5,350'},
+{n:'Rain Trousers',c:'Clothing',d:'Light navy over-trousers with elastic waist for wet days.',img:'pants.webp',t:'#CBDAE8',price:'Market guide: KSh 1,700–2,650'},
+{n:'Fleece Jacket',c:'Clothing',d:'Soft warm mid-layer for cold mornings and campfire nights.',img:'fleece-red.webp',t:'#F6CFD2',tag:'Warm',price:'Market guide: KSh 2,450–4,050'},
+{n:'Glacier Softshell Jacket',c:'Clothing',d:'Fleece-lined hooded softshell with zip pockets.',img:'softshell-blue.webp',t:'#BFE0EE',price:'Market guide: KSh 4,600–9,750'},
+{n:'Shadow Softshell Jacket',c:'Clothing',d:'Black fleece-lined softshell with a warm hood.',img:'softshell-black.webp',t:'#D9DDD6',price:'Market guide: KSh 4,600–9,750'},
+{n:'Quick-Dry Hiking Shirt · Sand',c:'Clothing',d:'Desert khaki version with the same zip chest pocket.',img:'shirt-khaki.webp',t:'#EBDCC3',price:'Market guide: KSh 1,850–3,500'},
+{n:'Hiking Socks · Black',c:'Accessories',d:'Two pairs. Cushioned, with padded heel and toe.',img:'socks-black.webp',t:'#EBD9BD',price:'Market guide: KSh 1,450–2,150'},
+{n:'Hiking Socks · Navy',c:'Accessories',d:'Two pairs in navy with an arch support band.',img:'socks-navy.webp',t:'#C9D8E6',price:'Market guide: KSh 1,450–2,150'},
+{n:'Hiking Hat · Olive',c:'Accessories',d:'Full-brim sun hat with vent eyelets and chin cord.',img:'hat.webp',t:'#E4E8C4',price:'Market guide: KSh 650–3,250'},
+{n:'Hiking Hat · Tan',c:'Accessories',d:'The same wide brim in tan.',img:'hat-tan.webp',t:'#F0DCB8',price:'Market guide: KSh 650–3,250'},
+{n:'Sunglasses',c:'Accessories',d:'Matte-black frames with dark lenses for glare on the trail.',img:'sunglasses.webp',t:'#E4E6EC',tag:'New',price:'Market guide: KSh 850–3,450'},
+{n:'Tactical Fingerless Gloves',c:'Accessories',d:'Padded knuckles, grippy palms and an adjustable wrist strap.',img:'gloves-tactical.webp',t:'#E3E8C0',tag:'New',price:'Market guide: KSh 469–1,750'},
+{n:'Thermal Running Gloves',c:'Accessories',d:'Thin stretchy gloves for cold starts and layering.',img:'gloves-thermal.webp',t:'#D9DEE6',price:'Market guide: KSh 750–1,710'},
+{n:'Camping Tent',c:'Camping',d:'Quick-pitch dome tent with a roomy door and mesh window.',img:'tent.webp',t:'#C8D8C2',scene:1,tag:'Camp',price:'Market guide: KSh 5,950–13,400'},
+{n:'Sleeping Bag',c:'Camping',d:'Warm hooded mummy bag with compression sack and pillow.',img:'sleeping-bag.webp',t:'#EADCC4',price:'Market guide: KSh 2,450–6,350'},
+{n:'Inflatable Sleeping Mat · Navy',c:'Camping',d:'Air-cell mat with a built-in pillow. Light to carry.',img:'mat-navy.webp',t:'#CBD6EA',tag:'New',price:'Market guide: KSh 2,837–3,899'},
+{n:'Self-Inflating Mat · Green',c:'Camping',d:'Thick, comfy mat that rolls up small for the pack.',img:'mat-green.webp',t:'#D6E5C6',tag:'New',price:'Market guide: KSh 4,999–5,850'},
+{n:'Camp Cot',c:'Camping',d:'Padded folding cot for a proper night under the stars.',img:'camp-cot.webp',t:'#E2DCCD',scene:1,price:'Market guide: KSh 5,700–8,999'},
+{n:'Expedition Hiking Backpack',c:'Packs',d:'Big-capacity frame pack with side pockets and straps.',img:'pack-green.webp',t:'#DDEBC0',tag:'New',price:'Market guide: KSh 3,750–10,900'},
+{n:'Trail Pack 30L',c:'Packs',d:'Day-hike pack with chest strap, mesh pockets and rain-ready zips.',img:'pack-red.webp',t:'#F3D2CE',tag:'New',price:'Market guide: KSh 1,620–3,750'},
+{n:'Camo Rucksack',c:'Packs',d:'Tough camouflage pack with webbing and roomy compartments.',img:'pack-camo.webp',t:'#D5DDC4',tag:'New',price:'Market guide: KSh 2,590–5,500'},
+{n:'Heritage Canvas Rucksack',c:'Packs',d:'Rugged canvas-and-leather pack with roomy side pockets.',img:'rucksack.webp',t:'#D8E1C6',tag:'Statement piece',price:'Market guide: KSh 3,500–8,000'},
+{n:'Trail Shoes',c:'Footwear',d:'Low-cut grippy trail shoe with a deep-lug outsole.',img:'trail-shoe.webp',t:'#DDE3DB',tag:'New',price:'Market guide: KSh 2,224–8,685'},
+{n:'Full-Size Black Binoculars · Red Lens',c:'Optics',d:'Classic full-size binoculars with a textured grip and striking red lens finish.',img:'binocular-black-red.webp',t:'#E9E3D8',tag:'New',price:'Market guide: KSh 4,999–5,999'},
+{n:'Rugged KZ1000 Binoculars',c:'Optics',d:'Rugged dark-body optical viewer. Confirm magnification and exact model specifications before ordering.',img:'binocular-rugged.webp',t:'#DCE3E5',tag:'New',price:'Price on request'},
+{n:'Compact Kids Binoculars · Red Lens',c:'Optics',d:'Lightweight, colourful binoculars for children’s outdoor discovery and play.',img:'binocular-kids-red.webp',t:'#E8E6F0',tag:'Kids',price:'Market guide: KSh 350–2,777'}
 ];
 (function(){
 var grid=document.getElementById('gear-grid'),chips=document.getElementById('gear-chips');
@@ -248,7 +255,7 @@ function draw(cat){
     return '<a class="card'+big+'" style="--t:'+g.t+';view-transition-name:g'+GEAR.indexOf(g)+'" target="_blank" rel="noopener" href="https://wa.me/254722381811?text='+msg+'" aria-label="Ask about '+esc(g.n)+' on WhatsApp">'
     +'<div class="pic"><span class="no" aria-hidden="true">'+String(GEAR.indexOf(g)+1).padStart(2,'0')+'</span>'+(g.tag?'<span class="tag">'+esc(g.tag)+'</span>':'')
     +'<img src="'+g.img+'" alt="'+esc(g.n)+'" loading="lazy"></div>'
-    +'<div class="meta"><h3>'+esc(g.n)+'</h3><p>'+esc(g.d)+'</p><span class="go">'+arrow+'</span></div></a>'}).join('');
+    +'<div class="meta"><h3>'+esc(g.n)+'</h3><p>'+esc(g.d)+'</p>'+(g.price?'<span class="price">'+esc(g.price)+'</span>':'')+'<span class="go">'+arrow+'</span></div></a>'}).join('');
 }
 var cats=['All'].concat(GEAR.map(function(g){return g.c}).filter(function(c,i,a){return a.indexOf(c)===i}));
 chips.innerHTML=cats.map(function(c,i){return '<button type="button" aria-pressed="'+(i===0)+'">'+c+'</button>'}).join('');
